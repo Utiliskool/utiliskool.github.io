@@ -8,6 +8,11 @@
         "role": "owner",
         "name": "Squeeg",
         "link": "https://www.youtube.com/@squeeg-gaming"
+    },
+    {
+        "role": "owner",
+        "name": "AstroGuy",
+        "link": "https://www.youtube.com/@astroguy7456"
      },
      { 
         "role": "owner",
@@ -18,12 +23,6 @@
         "role": "helper",
         "name": "KING_MAST3R2O1O",
         "link": "https://www.youtube.com/@KING_MAST3R2O1O"
-    },
-    {
-        "role": "helper",
-        "name": "AstroGuy",
-        "link": "https://www.youtube.com/@astroguy7456"
-
     },
     {
         "role": "helper",
