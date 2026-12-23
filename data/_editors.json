@@ -1,5 +1,9 @@
 [
-        {
+    {
+        "role": "owner",
+        "name": "Util",
+        "link": "https://www.youtube.com/@realnumbwentafk"
+    {
         "role": "owner",
         "name": "idk__numb",
         "link": "https://www.youtube.com/@realnumbwentafk"
@@ -96,16 +100,6 @@
     },
     {
         "role": "helper",
-        "name": "AstroGuy",
-        "link": "https://www.youtube.com/@astroguy7456"
-    },
-    {
-        "role": "helper",
-        "name": "Hypersonic_Time",
-        "link": "https://scratch.mit.edu/users/hypersonic_time/"
-    },
-    {
-        "role": "helper",
         "name": "Wallyt12",
         "link": "https://www.youtube.com/@wallyt_games7420"
     },
@@ -113,11 +107,6 @@
         "role": "helper",
         "name": "PlayerEpic86",
         "link": "https://scratch.mit.edu/users/ECLIPSEteam"
-    },
-    {
-        "role": "helper",
-        "name": "Wallyt12",
-        "link": "https://www.youtube.com/@wallyt_games7420"
     },
     {
         "role": "helper",
