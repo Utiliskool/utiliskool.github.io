@@ -197,10 +197,10 @@ export default {
                         Level requirement:
                     </h3>
                     <p>
-                        - Decoration is not required, but don't repeatedly submit slop or your levels will be denied
+                        - Decoration is required, if there is even slight decoration the level will get accepted
                     </p>
                     <p>
-			- Levels must be made on Real GD, submit SGD levels to the Definitive Demon List
+			 - Levels must be made on Real GD, submit SGD levels to the Definitive Demon List
                     </p>
                     <p>
                         - Boring remakes will be denied unless they are part of an inside joke
