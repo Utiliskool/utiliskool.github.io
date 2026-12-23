@@ -34,6 +34,69 @@
         <script src="https://unpkg.com/vue@3.2.31/dist/vue.global.js"></script>
         <script src="https://unpkg.com/vue-router@4.0.14/dist/vue-router.global.prod.js"></script>
         <script type="module" src="/js/main.js"></script>
+        <script>
+window.addEventListener('load', () => {
+  const canvas = document.getElementById('snow-canvas');
+  const toggle = document.getElementById('snow-toggle');
+  if (!canvas || !toggle) return;
+
+  const ctx = canvas.getContext('2d');
+  let w = canvas.width = window.innerWidth;
+  let h = canvas.height = window.innerHeight;
+  let snowOn = localStorage.getItem('cscl-snow') !== 'off';
+  let rafId = null;
+
+  const flakes = Array.from({ length: 500 }, () => ({
+    x: Math.random() * w,
+    y: Math.random() * h,
+    r: Math.random() * 4.5 + 1.5,
+    vy: Math.random() * 2.2 + 0.8,
+    vx: Math.random() * 1.2 - 0.6,
+    o: Math.random() * 0.6 + 0.35
+  }));
+
+  window.addEventListener('resize', () => {
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
+  });
+
+  function draw() {
+    if (!snowOn) return;
+    ctx.clearRect(0, 0, w, h);
+    for (const f of flakes) {
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255, 255, 255, ${f.o})`;
+      ctx.fill();
+      f.y += f.vy;
+      f.x += f.vx;
+      if (f.y > h) { f.y = -5; f.x = Math.random() * w; }
+      if (f.x > w) f.x = 0;
+      if (f.x < 0) f.x = w;
+    }
+    rafId = requestAnimationFrame(draw);
+  }
+
+  function updateUI() {
+    toggle.textContent = snowOn ? 'Snow: ON' : 'Snow: OFF';
+    canvas.style.display = snowOn ? 'block' : 'none';
+    if (snowOn) {
+      draw();
+    } else {
+      cancelAnimationFrame(rafId);
+      ctx.clearRect(0, 0, w, h);
+    }
+  }
+
+  toggle.addEventListener('click', () => {
+    snowOn = !snowOn;
+    localStorage.setItem('cscl-snow', snowOn ? 'on' : 'off');
+    updateUI();
+  });
+
+  updateUI();
+});
+</script>
     </head>
     <body id="app">
         <header :class="{ dark: store.dark, 'darker': store.darker }">
@@ -81,5 +144,7 @@
             </nav>
         </header>
         <router-view :class="{ dark: store.dark, 'darker': store.darker }"></router-view>
+        <canvas id="snow-canvas" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
+        <button id="snow-toggle" style="position:fixed;bottom:16px;right:16px;z-index:10000;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.25);background:rgba(20,20,28,0.85);color:#fff;font-size:13px;font-weight:600;cursor:pointer;backdrop-filter:blur(6px);">Snow: ON</button
     </body>
 </html>
