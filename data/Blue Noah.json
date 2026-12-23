@@ -9,5 +9,11 @@
     "password": "Rake/CBF/No RT",
     "description": "Canela demon, verified by Squeeg in 18-20K attempts",
     "records": [
+        {
+        "user": "evnado",
+        "link": "https://youtu.be/xhAt9bW1AJo",
+        "hz": "240",
+        "percent": 100
+        }
     ]
 }
