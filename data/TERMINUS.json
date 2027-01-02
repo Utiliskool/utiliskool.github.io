@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "FlyHec",
     "records": [
+        {
+        "user": "evnado",
+        "link": "",
+        "hz": "CBF",
+        "percent": 100
+        }
     ]
 }
