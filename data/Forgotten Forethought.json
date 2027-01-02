@@ -3,40 +3,10 @@
     "name": "Forgotten Forethought",
     "author": "Delgado_Yeet_404",
     "creators": [],
-    "verifier": "Delgado_Yeet_404", 
-    "verification": "https://www.youtube.com/watch?v=MrbRn4aHF5A",
+    "verifier": "Copsstartkissingmyhotmouth", 
+    "verification": "https://youtube.com/live/myGaX6AuPu8",
     "percentToQualify": 100,
     "password": "Rake/CBF",
     "records": [
-                    {
-    "user": "jsgoofy",
-    "link": "https://www.youtube.com/watch?v=LF2fVGGLsRU",
-    "hz": 240,
-    "percent": 100
-    },
-                        {
-    "user": "Radiant",
-    "link": "https://youtube.com/shorts/D9DWKu_16S4",
-    "hz": "CBF",
-    "percent": 100
-    },
-                                                                                                                                                               {
-            "user": "Squeeg",
-            "link": "www.youtube.com/watch?v=3Gn3qWygPVY",
-            "hz": 240,
-            "percent": 100
-        },
-                                                                                                                                                               {
-            "user": "evnado",
-            "link": "https://youtu.be/2fJzU1V8mlo",
-            "hz": 240,
-            "percent": 100
-        },
-                                {
-        "user": "Copsstartkissingmyhotmouth",
-        "link": "https://youtube.com/live/myGaX6AuPu8",
-            "hz": 240,
-            "percent": 100
-        }
     ]
 }
